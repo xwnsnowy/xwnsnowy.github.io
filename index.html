@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)</title>
-<meta name="description" content="xwnsnowy là Nguyễn Tiến Thành, còn gọi là Tommy Nguyen, tốt nghiệp Kỹ thuật phần mềm tại Đại học FPT (FPT University), sống tại Hà Nội, thích biến ý tưởng thành sản phẩm thật cùng AI.">
+<title>xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen) | FPT University</title>
+<meta name="description" content="xwnsnowy là Nguyễn Tiến Thành, còn gọi là Tommy Nguyen, cựu sinh viên Kỹ thuật phần mềm Đại học FPT (FPT University), sống tại Hà Nội, làm phần mềm và sản phẩm AI.">
 <meta name="author" content="Nguyễn Tiến Thành">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://xwnsnowy.github.io/">
 
 <!-- Google Search Console: giữ thẻ này để trang luôn được xác minh -->
@@ -14,9 +15,9 @@
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://xwnsnowy.github.io/">
 <meta property="og:site_name" content="xwnsnowy">
-<meta property="og:title" content="xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)">
-<meta property="og:description" content="xwnsnowy là Nguyễn Tiến Thành, còn gọi là Tommy Nguyen. Biến ý tưởng thành sản phẩm thật cùng AI.">
-<meta property="og:image" content="https://avatars.githubusercontent.com/u/109363894?v=4">
+<meta property="og:title" content="xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen) | FPT University">
+<meta property="og:description" content="xwnsnowy là Nguyễn Tiến Thành, còn gọi là Tommy Nguyen, cựu sinh viên Đại học FPT. Biến ý tưởng thành sản phẩm thật cùng AI.">
+<meta property="og:image" content="https://xwnsnowy.github.io/assets/nguyen-tien-thanh-tommy-nguyen-xwnsnowy.jpg">
 <meta property="og:locale" content="vi_VN">
 <meta property="profile:username" content="xwnsnowy">
 <meta name="twitter:card" content="summary">
@@ -27,35 +28,82 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "@id": "https://xwnsnowy.github.io/#page",
-  "url": "https://xwnsnowy.github.io/",
-  "name": "xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)",
-  "inLanguage": ["vi", "en"],
-  "mainEntity": {
-    "@type": "Person",
-    "@id": "https://xwnsnowy.github.io/#person",
-    "name": "Nguyễn Tiến Thành",
-    "alternateName": ["Tommy Nguyen", "xwnsnowy", "Nguyen Tien Thanh"],
-    "url": "https://xwnsnowy.github.io/",
-    "image": "https://avatars.githubusercontent.com/u/109363894?v=4",
-    "description": "Tốt nghiệp ngành Kỹ thuật phần mềm tại Đại học FPT (FPT University), thích biến ý tưởng thành sản phẩm thật cùng AI.",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "FPT University",
-      "alternateName": "Đại học FPT"
-    },
-    "homeLocation": {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Hà Nội",
-        "addressCountry": "VN"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://xwnsnowy.github.io/#website",
+      "url": "https://xwnsnowy.github.io/",
+      "name": "xwnsnowy",
+      "alternateName": [
+        "Nguyễn Tiến Thành",
+        "Tommy Nguyen"
+      ],
+      "inLanguage": [
+        "vi",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://xwnsnowy.github.io/#person"
       }
     },
-    "knowsAbout": ["Software engineering", "Web development", "TypeScript", "React", "Next.js", "Retrieval-augmented generation"],
-    "sameAs": ["https://github.com/xwnsnowy"]
-  }
+    {
+      "@type": "ProfilePage",
+      "@id": "https://xwnsnowy.github.io/#page",
+      "url": "https://xwnsnowy.github.io/",
+      "name": "xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen) | FPT University",
+      "inLanguage": [
+        "vi",
+        "en"
+      ],
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://xwnsnowy.github.io/#person",
+        "name": "Nguyễn Tiến Thành",
+        "alternateName": [
+          "Tommy Nguyen",
+          "Tommy Nguyễn",
+          "xwnsnowy",
+          "Nguyen Tien Thanh"
+        ],
+        "url": "https://xwnsnowy.github.io/",
+        "image": "https://xwnsnowy.github.io/assets/nguyen-tien-thanh-tommy-nguyen-xwnsnowy.jpg",
+        "description": "Tốt nghiệp ngành Kỹ thuật phần mềm tại Đại học FPT (FPT University), thích biến ý tưởng thành sản phẩm thật cùng AI.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "FPT University",
+          "alternateName": [
+            "Đại học FPT",
+            "Trường Đại học FPT",
+            "FPTU"
+          ]
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Hà Nội",
+            "addressCountry": "VN"
+          }
+        },
+        "knowsAbout": [
+          "Software engineering",
+          "Web development",
+          "TypeScript",
+          "React",
+          "Next.js",
+          "Retrieval-augmented generation"
+        ],
+        "sameAs": [
+          "https://github.com/xwnsnowy"
+        ]
+      },
+      "isPartOf": {
+        "@id": "https://xwnsnowy.github.io/#website"
+      },
+      "dateCreated": "2026-12-22T21:00:00+07:00",
+      "dateModified": "2026-12-23T14:11:11+07:00"
+    }
+  ]
 }
 </script>
 
@@ -112,6 +160,9 @@
   p:last-child { margin-bottom: 0; }
   .en { color: var(--muted); }
   .avatar { display: block; width: 7rem; height: 7rem; margin-bottom: 1.5rem; border-radius: .75rem; border: 1px solid var(--line); }
+  .faq { grid-column: 1 / -1; }
+  .qa { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 4rem; }
+  h3 { margin: 0 0 .375rem; font-size: 1.0625rem; line-height: 1.4; }
   dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .625rem 1.5rem; }
   dt { color: var(--muted); }
   dd { margin: 0; overflow-wrap: anywhere; }
@@ -122,6 +173,7 @@
     h1 .real { font-size: calc(58 * var(--u)); }
     h1 .english { font-size: calc(36 * var(--u)); }
     .role { font-size: calc(27 * var(--u)); }
+    .qa { grid-template-columns: minmax(0, 1fr); }
     .info { grid-template-columns: minmax(0, 1fr); margin-top: .75rem; padding: 1.5rem 1.25rem; }
   }
   @media (prefers-reduced-motion: reduce) { .role::after { animation: none; } }
@@ -155,7 +207,7 @@
 
     <section aria-labelledby="profile">
       <h2 id="profile">Thông tin cá nhân</h2>
-      <img class="avatar" src="https://avatars.githubusercontent.com/u/109363894?v=4" width="112" height="112" alt="Ảnh đại diện của xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)">
+      <img class="avatar" src="assets/nguyen-tien-thanh-tommy-nguyen-xwnsnowy.jpg" width="112" height="112" alt="Ảnh đại diện của xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)">
       <dl>
         <dt>Họ tên</dt><dd>Nguyễn Tiến Thành</dd>
         <dt>Tên không dấu</dt><dd>Nguyen Tien Thanh</dd>
@@ -166,6 +218,27 @@
         <dt>Lĩnh vực</dt><dd>Phát triển phần mềm, sản phẩm AI</dd>
         <dt>GitHub</dt><dd><a rel="me" href="https://github.com/xwnsnowy">github.com/xwnsnowy</a></dd>
       </dl>
+    </section>
+    <section class="faq" aria-labelledby="faq">
+      <h2 id="faq">Câu hỏi thường gặp</h2>
+      <div class="qa">
+        <div>
+          <h3>Tommy Nguyen ở Đại học FPT là ai?</h3>
+          <p>Tommy Nguyen là tên tiếng Anh của Nguyễn Tiến Thành, cựu sinh viên ngành Kỹ thuật phần mềm tại Đại học FPT. Tên trên mạng của anh là xwnsnowy.</p>
+        </div>
+        <div>
+          <h3>Nguyễn Tiến Thành (xwnsnowy) làm gì?</h3>
+          <p>Anh phát triển phần mềm: website, ứng dụng, công cụ tự động và sản phẩm AI. Các dự án công khai của anh có trên <a href="https://github.com/xwnsnowy">GitHub</a>.</p>
+        </div>
+        <div>
+          <h3>Tên của anh được viết thế nào?</h3>
+          <p>Tên đầy đủ là Nguyễn Tiến Thành, viết không dấu là Nguyen Tien Thanh. Tên tiếng Anh là Tommy Nguyen, cũng có thể viết là Tommy Nguyễn.</p>
+        </div>
+        <div lang="en">
+          <h3>Who is Tommy Nguyen from FPT University?</h3>
+          <p>Tommy Nguyen is the English name of Nguyen Tien Thanh, a software engineering alumnus of FPT University in Vietnam. He goes by xwnsnowy online.</p>
+        </div>
+      </div>
     </section>
   </main>
 </div>
