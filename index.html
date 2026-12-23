@@ -20,10 +20,10 @@
 <meta property="og:locale" content="vi_VN">
 <meta property="profile:username" content="xwnsnowy">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#071326">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23071326'/%3E%3Cpath d='M9 9l14 14M23 9L9 23' stroke='%2364f5ff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#050b18">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
-<!-- Khi có thêm mạng xã hội, thêm link vào "sameAs" và vào mục Liên hệ ở cuối trang -->
+<!-- Khi có thêm mạng xã hội, thêm link vào "sameAs" và vào mục Thông tin cá nhân -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -57,12 +57,13 @@
 <style>
   :root {
     color-scheme: dark;
-    --bg: #071326;
-    --line: #1f3a5c;
+    --bg: #050b18;
+    --panel: #071326;
+    --line: #314565;
     --text: #f1faff;
     --muted: #b3cce6;
-    --accent: #64f5ff;
-    --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --ice: #64f5ff;
+    --sans: Arial, "Helvetica Neue", "Segoe UI", system-ui, sans-serif;
     --mono: ui-monospace, "Cascadia Code", Consolas, "SF Mono", Menlo, monospace;
   }
   * { box-sizing: border-box; }
@@ -70,102 +71,98 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font: 400 1.0625rem/1.65 var(--sans);
+    font: 400 1.0625rem/1.7 var(--sans);
     -webkit-text-size-adjust: 100%;
   }
-  .wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
-  a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+  .wrap { max-width: 77rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  a { color: var(--ice); text-underline-offset: .2em; text-decoration-thickness: 1px; }
   a:hover { text-decoration-thickness: 2px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
-  p { margin: 0 0 1rem; max-width: 65ch; }
+  a:focus-visible { outline: 2px solid var(--ice); outline-offset: 4px; border-radius: 2px; }
 
-  .hero {
+  /* Banner: chữ co giãn theo bề ngang của hình, --u = 1px trên hình gốc */
+  .hero { position: relative; container-type: inline-size; }
+  .hero .art { display: block; width: 100%; height: auto; }
+  .id { --u: calc(100cqw / 1200); position: absolute; left: calc(46 * var(--u)); top: calc(133 * var(--u)); }
+  h1 { margin: 0; line-height: 1.2; font-weight: 700; }
+  h1 span, h1 img { display: block; }
+  h1 .handle img { width: calc(590 * var(--u)); height: auto; }
+  h1 .real { margin: calc(16 * var(--u)) 0 0 calc(3 * var(--u)); font-size: calc(46 * var(--u)); }
+  h1 .english { margin-left: calc(3 * var(--u)); font-size: calc(28 * var(--u)); font-weight: 400; color: var(--muted); }
+  .role { margin: calc(14 * var(--u)) 0 0 calc(3 * var(--u)); font: 400 calc(24 * var(--u))/1.3 var(--mono); color: var(--ice); }
+  .role::after { content: ""; display: inline-block; width: .6em; height: .14em; margin-left: .35em; background: currentColor; animation: blink 1.1s steps(2, jump-none) infinite; }
+  @keyframes blink { to { opacity: 0; } }
+
+  .info {
     display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 2rem 3rem;
-    align-items: center;
-    padding-block: 5rem 3.5rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem 4rem;
+    margin-top: 1.5rem;
+    padding: 2.5rem 3rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
   }
-  h1 { margin: 0; line-height: 1.15; text-wrap: balance; }
-  h1 .handle {
-    display: block;
-    font: 500 1.25rem/1.4 var(--mono);
-    color: var(--accent);
-    margin-bottom: .75rem;
-  }
-  h1 .real { display: block; font-size: clamp(2.25rem, 7vw, 4rem); font-weight: 700; letter-spacing: -.02em; }
-  h1 .english { display: block; font-size: clamp(1.25rem, 3.5vw, 1.75rem); font-weight: 400; color: var(--muted); margin-top: .5rem; }
-  .avatar { width: 11rem; height: 11rem; border-radius: 1rem; display: block; background: var(--line); }
-
-  section { border-top: 1px solid var(--line); padding-block: 2.5rem; display: grid; grid-template-columns: 12rem 1fr; gap: 1rem 3rem; }
-  h2 { margin: 0; font-size: 1.25rem; line-height: 1.4; font-weight: 600; }
-  section p:last-child { margin-bottom: 0; }
+  h2 { margin: 0 0 1.25rem; padding-bottom: .75rem; font-size: 1.375rem; line-height: 1.3; background: linear-gradient(90deg, var(--ice) 4rem, var(--line) 4rem) left bottom / 100% 2px no-repeat; }
+  p { margin: 0 0 1rem; }
+  p:last-child { margin-bottom: 0; }
   .en { color: var(--muted); }
+  .avatar { display: block; width: 7rem; height: 7rem; margin-bottom: 1.5rem; border-radius: .75rem; border: 1px solid var(--line); }
+  dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .625rem 1.5rem; }
+  dt { color: var(--muted); }
+  dd { margin: 0; overflow-wrap: anywhere; }
 
-  .projects { list-style: none; margin: 0; padding: 0; display: grid; gap: 2rem; }
-  h3 { margin: 0 0 .25rem; font-size: 1.125rem; line-height: 1.4; }
-  .projects p { margin-bottom: .5rem; }
-  .meta { font: 400 .875rem/1.6 var(--mono); color: var(--muted); }
-
-  main { border-bottom: 1px solid var(--line); }
-  footer.wrap { padding-block: 2rem 3rem; color: var(--muted); font-size: .9375rem; }
-
-  @media (max-width: 44rem) {
-    .hero { grid-template-columns: 1fr; padding-block: 3rem 2.5rem; }
-    .avatar { width: 6rem; height: 6rem; order: -1; }
-    section { grid-template-columns: 1fr; padding-block: 2rem; }
+  @media (max-width: 47.5rem) {
+    .wrap { padding: .75rem .75rem 2rem; }
+    .id { --u: calc(100cqw / 700); }
+    h1 .real { font-size: calc(58 * var(--u)); }
+    h1 .english { font-size: calc(36 * var(--u)); }
+    .role { font-size: calc(27 * var(--u)); }
+    .info { grid-template-columns: minmax(0, 1fr); margin-top: .75rem; padding: 1.5rem 1.25rem; }
   }
+  @media (prefers-reduced-motion: reduce) { .role::after { animation: none; } }
 </style>
 </head>
 <body>
 
-<header class="wrap hero">
-  <h1>
-    <span class="handle">xwnsnowy</span>
-    <span class="real">Nguyễn Tiến Thành</span>
-    <span class="english">(Tommy Nguyen)</span>
-  </h1>
-  <img class="avatar" src="https://avatars.githubusercontent.com/u/109363894?v=4" width="176" height="176" alt="Ảnh đại diện của xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)">
-</header>
-
-<main class="wrap">
-  <section aria-labelledby="about">
-    <h2 id="about">xwnsnowy là ai?</h2>
-    <div>
-      <p><strong>xwnsnowy</strong> là tên trên mạng của <strong>Nguyễn Tiến Thành</strong>, còn gọi là <strong>Tommy Nguyen</strong>. Mình tốt nghiệp ngành kỹ thuật phần mềm và sống tại Hà Nội.</p>
-      <p>Mình làm ứng dụng web và tìm hiểu cách AI giúp mọi người kiểm tra lại công việc của họ: một đề xuất sửa code phải dẫn được về tài liệu gốc, một câu trả lời sai phải có lời giải thích dễ hiểu.</p>
-      <p class="en" lang="en"><strong>xwnsnowy</strong> is the online name of <strong>Nguyễn Tiến Thành</strong>, also known as <strong>Tommy Nguyen</strong>, a software engineering graduate based in Hanoi, Vietnam. I build web apps and explore how AI can help people check their work.</p>
+<div class="wrap">
+  <header class="hero">
+    <picture>
+      <source media="(max-width: 47.5rem)" srcset="assets/hero-mobile.svg" width="700" height="920">
+      <img class="art" src="assets/hero.svg" width="1200" height="478" alt="">
+    </picture>
+    <div class="id">
+      <h1>
+        <span class="handle"><img src="assets/wordmark.svg" width="590" height="60" alt="xwnsnowy"></span>
+        <span class="real">Nguyễn Tiến Thành</span>
+        <span class="english">(Tommy Nguyen)</span>
+      </h1>
+      <p class="role" lang="en">&gt; Software engineering + AI tools</p>
     </div>
-  </section>
+  </header>
 
-  <section aria-labelledby="projects">
-    <h2 id="projects">Dự án nổi bật</h2>
-    <ul class="projects">
-      <li>
-        <h3><a href="https://github.com/xwnsnowy/agentic-rag-assistant">LangGraph Migration Workbench</a></h3>
-        <p>Chuyển code LangGraph v0.x sang v1.0. Mỗi thay đổi đều kèm trích dẫn từ tài liệu để bạn tự kiểm tra. <a href="https://agentic-rag-assistant.vercel.app">Dùng thử</a></p>
-        <div class="meta">Next.js, FastAPI, LangGraph, pgvector</div>
-      </li>
-      <li>
-        <h3><a href="https://github.com/xwnsnowy/toeic-ai">TOEIC AI Coach</a></h3>
-        <p>Luyện từ vựng và TOEIC Part 5 cho người Việt, lưu lại câu sai và giải thích bằng tiếng Việt.</p>
-        <div class="meta">Next.js, TypeScript, Supabase, Prisma</div>
-      </li>
-      <li>
-        <h3><a href="https://github.com/xwnsnowy/xwshub-saas-b2b">XWSHub</a></h3>
-        <p>Nhắn tin nhóm theo thời gian thực, có AI tóm tắt các cuộc trò chuyện dài.</p>
-        <div class="meta">Next.js, React, Prisma, Cloudflare Durable Objects</div>
-      </li>
-    </ul>
-  </section>
+  <main class="info">
+    <section aria-labelledby="about">
+      <h2 id="about">xwnsnowy là ai?</h2>
+      <p><strong>xwnsnowy</strong> là tên trên mạng của <strong>Nguyễn Tiến Thành</strong>, còn gọi là <strong>Tommy Nguyen</strong>. Mình tốt nghiệp ngành kỹ thuật phần mềm và sống tại Hà Nội.</p>
+      <p>Mình làm ứng dụng web và tìm hiểu cách AI giúp mọi người kiểm tra lại công việc của họ.</p>
+      <p class="en" lang="en"><strong>xwnsnowy</strong> is the online name of <strong>Nguyễn Tiến Thành</strong>, also known as <strong>Tommy Nguyen</strong>, a software engineering graduate based in Hanoi, Vietnam. I build web apps and explore how AI can help people check their work.</p>
+    </section>
 
-  <section aria-labelledby="contact">
-    <h2 id="contact">Liên hệ</h2>
-    <p>GitHub: <a rel="me" href="https://github.com/xwnsnowy">github.com/xwnsnowy</a></p>
-  </section>
-</main>
-
-<footer class="wrap">xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)</footer>
+    <section aria-labelledby="profile">
+      <h2 id="profile">Thông tin cá nhân</h2>
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/109363894?v=4" width="112" height="112" alt="Ảnh đại diện của xwnsnowy – Nguyễn Tiến Thành (Tommy Nguyen)">
+      <dl>
+        <dt>Họ tên</dt><dd>Nguyễn Tiến Thành</dd>
+        <dt>Tên tiếng Anh</dt><dd>Tommy Nguyen</dd>
+        <dt>Tên trên mạng</dt><dd>xwnsnowy</dd>
+        <dt>Nơi sống</dt><dd>Hà Nội, Việt Nam</dd>
+        <dt>Học vấn</dt><dd>Tốt nghiệp ngành kỹ thuật phần mềm</dd>
+        <dt>Lĩnh vực</dt><dd>Ứng dụng web, công cụ AI</dd>
+        <dt>GitHub</dt><dd><a rel="me" href="https://github.com/xwnsnowy">github.com/xwnsnowy</a></dd>
+      </dl>
+    </section>
+  </main>
+</div>
 
 </body>
 </html>
